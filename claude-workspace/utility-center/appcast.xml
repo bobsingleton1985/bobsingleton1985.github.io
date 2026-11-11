@@ -4,23 +4,23 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Utility Center</title>
         <item>
-            <title>3.4.0</title>
-            <pubDate>Wed, 28 Oct 2026 09:07:23 +0300</pubDate>
-            <sparkle:version>3.4.0</sparkle:version>
-            <sparkle:shortVersionString>3.4.0</sparkle:shortVersionString>
+            <title>3.4.1</title>
+            <pubDate>Wed, 11 Nov 2026 14:07:26 +0300</pubDate>
+            <sparkle:version>3.4.1</sparkle:version>
+            <sparkle:shortVersionString>3.4.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Utility Center 3.4.0
+            <description sparkle:format="markdown"><![CDATA[# Utility Center 3.4.1
 
-- New: **Monitoring** — a card at the top of the main window and a separate «Мониторинг» window. Shows agents, the Claude route and systems with plain statuses (ОК / ВНИМ. / РИСК / СБОЙ / НЕТ ДАННЫХ), the time of the last check, and a log of state changes. Click a row for details.
-- Read-only: the window only reads the status page of the collector on Mac mini; it never restarts or changes anything.
-- Data older than 3 minutes is marked as stale instead of being shown as healthy.
-- The address is not built into the app: optional `monitorURL` in `site.json`, otherwise the Mac mini address from `site.json`.
+- Fix: **Доступ к клинике** no longer gets stuck on «Другой host-маршрут к клинике; не перезаписываю» while the Chuwi exit node is on. macOS creates a temporary (cloned) route to the clinic through the Tailscale tunnel; the helper now replaces that temporary entry with the route through the home router. Real routes configured by someone else are still left alone.
+- To pick up the fix, press «Обновить автозапуск» once after updating (the background helper is a copy of the app).
+- Fix: the background clinic helper (a copy of the app outside its bundle) crashed at launch since 3.2 because it could not find Sparkle.framework. Sparkle is now weak-linked, and the build checks that a lone copy of the executable starts.
+- Signing key rotated (old private key was lost). 3.4.0 and older cannot verify this feed: install 3.4.1 manually once from the ZIP; later updates arrive normally.
 ]]></description>
-            <enclosure url="https://bobsingleton1985.github.io/claude-workspace/utility-center/Utility-Center-3.4.0-macos14-arm64.zip" length="1295982" type="application/octet-stream" sparkle:edSignature="nWJkvB1UfJREqaX2ScyMhcF2gnohHps5TbKWW2XCLgkWYVdkuFPinYwRG6WA/mG6Lr2LC6xhzc32PPMnT2B6Dg=="></enclosure>
+            <enclosure url="https://bobsingleton1985.github.io/claude-workspace/utility-center/Utility-Center-3.4.1-macos14-arm64.zip" length="1298846" type="application/octet-stream" sparkle:edSignature="0Jh7br+b0v6ayqM3fzTGn16cnJnQzxjw8+G1BDk4rNeEgg4Mi5b+kJu+gqNfFALfy/1LGZZnjuhAMIQo+WTlBQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: PShBK6ZKObkqYfxhUx7l8QGw3uTSGarccMGruoDtOvfV9uQid5WbRzpUIPt6gJk8FasR8qqbizkNFOQeFGG2CQ==
-length: 1906
+edSignature: r5PvhV71H5wzBcXkq44b1aEmS+az35oSJ2hB9hgkuPxyOnZNuMLec9Q1bKhxAeQVUknYaTRGJQLQpVQvyCLFDQ==
+length: 2215
 -->
