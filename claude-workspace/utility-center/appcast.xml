@@ -4,23 +4,21 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Utility Center</title>
         <item>
-            <title>3.4.1</title>
-            <pubDate>Wed, 11 Nov 2026 14:07:26 +0300</pubDate>
-            <sparkle:version>3.4.1</sparkle:version>
-            <sparkle:shortVersionString>3.4.1</sparkle:shortVersionString>
+            <title>3.4.2</title>
+            <pubDate>Sun, 20 Dec 2026 12:18:28 +0100</pubDate>
+            <sparkle:version>3.4.2</sparkle:version>
+            <sparkle:shortVersionString>3.4.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Utility Center 3.4.1
+            <description sparkle:format="markdown"><![CDATA[# Utility Center 3.4.2
 
-- Fix: **Доступ к клинике** no longer gets stuck on «Другой host-маршрут к клинике; не перезаписываю» while the Chuwi exit node is on. macOS creates a temporary (cloned) route to the clinic through the Tailscale tunnel; the helper now replaces that temporary entry with the route through the home router. Real routes configured by someone else are still left alone.
-- To pick up the fix, press «Обновить автозапуск» once after updating (the background helper is a copy of the app).
-- Fix: the background clinic helper (a copy of the app outside its bundle) crashed at launch since 3.2 because it could not find Sparkle.framework. Sparkle is now weak-linked, and the build checks that a lone copy of the executable starts.
-- Signing key rotated (old private key was lost). 3.4.0 and older cannot verify this feed: install 3.4.1 manually once from the ZIP; later updates arrive normally.
+- После пробуждения Mac или смены IP по DHCP служба «Доступ к клинике» сверяет исходный адрес маршрута с текущим адресом домашнего интерфейса. При расхождении она обновляет свой маршрут на месте и проверяет результат.
+- После обычного обновления приложения один раз нажмите «Обновить автозапуск» в разделе «Доступ к клинике», чтобы обновить отдельную копию службы.
 ]]></description>
-            <enclosure url="https://bobsingleton1985.github.io/claude-workspace/utility-center/Utility-Center-3.4.1-macos14-arm64.zip" length="1298846" type="application/octet-stream" sparkle:edSignature="0Jh7br+b0v6ayqM3fzTGn16cnJnQzxjw8+G1BDk4rNeEgg4Mi5b+kJu+gqNfFALfy/1LGZZnjuhAMIQo+WTlBQ=="></enclosure>
+            <enclosure url="https://bobsingleton1985.github.io/claude-workspace/utility-center/Utility-Center-3.4.2-macos14-arm64.zip" length="1393007" type="application/octet-stream" sparkle:edSignature="gaoMt4Lh4Ml/0fpQh59lwDEcxmHfRwy6RDrTSSHLKQeVJQuVuc6ABAW2AL/+nTQWHd82HUHmEUr5G01ji+JnCg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: r5PvhV71H5wzBcXkq44b1aEmS+az35oSJ2hB9hgkuPxyOnZNuMLec9Q1bKhxAeQVUknYaTRGJQLQpVQvyCLFDQ==
-length: 2215
+edSignature: d1luoK4agaePeJBSZc1Sce8YSTOL4mHSOYLTARA+hRv8WQdcu6dQ2BEkviBPq6KfuVYte6WRQub7FUm8xCc5Cg==
+length: 1919
 -->
